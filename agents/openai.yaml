@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Review"
+  short_description: "Search and summarize academic papers."
+  default_prompt: "Use the literature-review skill to search papers for a journal, date range, or topic and produce structured summaries."
